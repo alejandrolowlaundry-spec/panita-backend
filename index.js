@@ -29,7 +29,7 @@ app.listen(PORT, () => {
 
   // Validate required env vars on startup
   const required = [
-    "ANTHROPIC_API_KEY",
+    "OPENAI_API_KEY",
     "WHATSAPP_ACCESS_TOKEN",
     "WHATSAPP_PHONE_NUMBER_ID",
     "WHATSAPP_VERIFY_TOKEN",
