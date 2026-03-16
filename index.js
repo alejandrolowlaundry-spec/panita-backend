@@ -21,7 +21,7 @@ app.get("/", (req, res) => {
 });
 
 // ── Start ─────────────────────────────────────────────────────────────────────
-app.listen(PORT, () => {
+app.listen(PORT, "0.0.0.0", () => {
   console.log("─────────────────────────────────────────");
   console.log(`  Panita Backend running on port ${PORT}`);
   console.log(`  Webhook URL: http://localhost:${PORT}/webhook`);
